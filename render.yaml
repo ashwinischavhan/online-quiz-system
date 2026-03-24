@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: online-quiz-system-backend
+    env: python
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: DATABASE_URL
+        value: "postgresql://neondb_owner:npg_nQx9qXV2ENht@ep-cool-pond-akzfgjnj-pooler.c-3.us-west-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+      - key: PYTHON_VERSION
+        value: "3.10.0"
