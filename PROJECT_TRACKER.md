@@ -45,7 +45,7 @@
 ### Phase 3 — Frontend (Next.js on Vercel)
 | # | Step | Status | Date |
 |---|------|--------|------|
-| 1 | Initialize Next.js project | ⬜ Pending | — |
+| 1 | Initialize Next.js project | ✅ Done | 2026-03-25 |
 | 2 | Build pages with HTML/CSS | ⬜ Pending | — |
 | 3 | Connect to backend API | ⬜ Pending | — |
 | 4 | Add quiz-taking UI | ⬜ Pending | — |
