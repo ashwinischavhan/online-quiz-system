@@ -16,7 +16,7 @@ export default function Home() {
             <h1 className="logo-text">Online Quiz System</h1>
           </div>
           <nav className="nav-actions">
-            <Link href="/signin" className="btn btn-ghost">Sign In</Link>
+            <Link href="/signin" className="btn btn-ghost" style={{ backgroundColor: '#3b82f6', color: 'white' }}>Sign In</Link>
             <Link href="/signup" className="btn btn-primary">Sign Up</Link>
           </nav>
         </header>
